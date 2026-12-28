@@ -36,8 +36,8 @@
 # Dependabot bumps both (.github/dependabot.yml, docker ecosystem) the way it
 # bumps the action SHAs.  Do not "tidy" these back to a bare tag.
 ARG DIST=trixie
-FROM debian:bookworm@sha256:2c037a04925515fdd6ea85ea14a682d0e79931f5e9f5d07b6dbfc6ba12f9e858 AS base-bookworm
-FROM debian:trixie@sha256:913f6706df59a68922d1dd08f78c2476560a8d367897200a6005b00e5f67c2d5 AS base-trixie
+FROM debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6 AS base-bookworm
+FROM debian:trixie@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c AS base-trixie
 FROM base-${DIST}
 
 ARG DEBIAN_FRONTEND=noninteractive
